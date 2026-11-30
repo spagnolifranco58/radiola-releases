@@ -1,10 +1,10 @@
 {
   "estable": null,
   "alfa": {
-    "version": "0.2.41",
-    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.41/Radiola-0.2.41.zip",
-    "sha256": "2c966a6b879f7350d402132269ec324f41fc587d6f8e2b976ebd20eb0b6036ce",
-    "size": 175660110,
-    "notas": "- Nueva categoría Mantenimiento en Configuración con el botón Borrar cachés: limpia enlaces de audio recordados, temporales de actualización, caché de yt-dlp, caché de la ayuda y el registro de errores. No toca favoritas, ajustes ni descargas.\n- Radiola ahora busca actualizaciones por su cuenta cada 30 minutos mientras está abierto, y te avisa si hay una nueva.\n- Más correcciones de español neutro."
+    "version": "0.2.42",
+    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.42/Radiola-0.2.42.zip",
+    "size": 175475444,
+    "sha256": "721b7067b10245c6f71fc55b27aaba4072769a06a7f56efe7847ac826c28f936",
+    "notas": "- Limpieza de cachés más segura: protege las actualizaciones en curso o pendientes de reinicio.\n- Solo borra caché de la ayuda, no sus datos de sesión ni cachés compartidas con otras aplicaciones.\n- Cuenta solo archivos eliminados e informa si quedaron elementos sin limpiar.\n- Incluye la comprobación automática de actualizaciones cada 30 minutos y las mejoras anteriores."
   }
 }
