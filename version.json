@@ -1,10 +1,10 @@
 {
   "estable": null,
   "alfa": {
-    "version": "0.2.39",
-    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.39/radiola-0.2.39-alfa.zip",
-    "sha256": "ed297fd4bc82e7397bdfc61a7add3a1fabd8b6e4221127f42d3f15c7d65e1a67",
-    "size": 175653977,
-    "notas": "- Nuevo atajo: Ctrl+5 abre Canales favoritos (también con el teclado numérico). Configuración sigue en Ctrl+coma y Ayuda en F1.\n- Incluye lo de 0.2.38: Canales favoritos como lista visible, con los videos del canal en la misma pantalla y Escape para volver."
+    "version": "0.2.40",
+    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.40/Radiola-0.2.40.zip",
+    "sha256": "cc0607689acd45378aa1149afd56bc597c000f4b2e0e3d7ce7f0cd4b078007ec",
+    "size": 175655957,
+    "notas": "- F1 ahora abre un menú pequeño: Ayuda de esta pantalla (en una ventana) o Abrir la ayuda completa. Ayuda en el menú de navegación sigue igual.\n- Todo el texto del programa pasa a español neutro: interfaz, ayuda, tutorial y mensajes.\n- Incluye Ctrl+5 para Canales favoritos y lo de 0.2.38."
   }
 }
