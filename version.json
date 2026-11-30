@@ -1,10 +1,10 @@
 {
   "estable": null,
   "alfa": {
-    "version": "0.2.40",
-    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.40/Radiola-0.2.40.zip",
-    "sha256": "cc0607689acd45378aa1149afd56bc597c000f4b2e0e3d7ce7f0cd4b078007ec",
-    "size": 175655957,
-    "notas": "- F1 ahora abre un menú pequeño: Ayuda de esta pantalla (en una ventana) o Abrir la ayuda completa. Ayuda en el menú de navegación sigue igual.\n- Todo el texto del programa pasa a español neutro: interfaz, ayuda, tutorial y mensajes.\n- Incluye Ctrl+5 para Canales favoritos y lo de 0.2.38."
+    "version": "0.2.41",
+    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.41/Radiola-0.2.41.zip",
+    "sha256": "2c966a6b879f7350d402132269ec324f41fc587d6f8e2b976ebd20eb0b6036ce",
+    "size": 175660110,
+    "notas": "- Nueva categoría Mantenimiento en Configuración con el botón Borrar cachés: limpia enlaces de audio recordados, temporales de actualización, caché de yt-dlp, caché de la ayuda y el registro de errores. No toca favoritas, ajustes ni descargas.\n- Radiola ahora busca actualizaciones por su cuenta cada 30 minutos mientras está abierto, y te avisa si hay una nueva.\n- Más correcciones de español neutro."
   }
 }
