@@ -1,10 +1,10 @@
 {
   "estable": null,
   "alfa": {
-    "version": "0.2.37",
-    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.37/radiola-0.2.37-alfa.zip",
-    "sha256": "993e78be490c7b3b1d5aa3bfa266509ec1e50ed9b91b1e3683a79ccd4a58c309",
-    "size": 175648115,
-    "notas": "- Escape ya no sale de Configuración: para volver usá Atrás o Alt+flecha izquierda.\n- El botón del menú dice \"Abrir navegación\" o \"Cerrar navegación\" según esté cerrado o abierto, como en las apps de Windows 11.\n- La primera vez que se abre Radiola aparece una ventana de bienvenida para empezar el tutorial.\n- La ayuda integrada (F1) tiene un botón Cerrar ayuda que vuelve a donde estabas."
+    "version": "0.2.38",
+    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.38/radiola-0.2.38-alfa.zip",
+    "sha256": "6e1736fa6f0a7bd0261c513978dcbda101a18da3bc789e7175da9fde0ba34b56",
+    "size": 175654222,
+    "notas": "- Arreglo: la lista de Canales favoritos estaba oculta y no aparecían los canales. Ahora se ve y NVDA la lee.\n- Enter o Abrir videos muestra los videos del canal en la misma pantalla, sin pasar por Buscar. Enter reproduce, Agregar a la cola, Copiar enlace, y Escape o Cerrar videos vuelven a la lista.\n- Incluye lo de 0.2.37: Escape ya no sale de Configuración, el botón del menú dice Abrir o Cerrar navegación, ventana de bienvenida con el tutorial y botón Cerrar ayuda en F1."
   }
 }
