@@ -1,10 +1,10 @@
 {
   "estable": null,
   "alfa": {
-    "version": "0.2.38",
-    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.38/radiola-0.2.38-alfa.zip",
-    "sha256": "6e1736fa6f0a7bd0261c513978dcbda101a18da3bc789e7175da9fde0ba34b56",
-    "size": 175654222,
-    "notas": "- Arreglo: la lista de Canales favoritos estaba oculta y no aparecían los canales. Ahora se ve y NVDA la lee.\n- Enter o Abrir videos muestra los videos del canal en la misma pantalla, sin pasar por Buscar. Enter reproduce, Agregar a la cola, Copiar enlace, y Escape o Cerrar videos vuelven a la lista.\n- Incluye lo de 0.2.37: Escape ya no sale de Configuración, el botón del menú dice Abrir o Cerrar navegación, ventana de bienvenida con el tutorial y botón Cerrar ayuda en F1."
+    "version": "0.2.39",
+    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.39/radiola-0.2.39-alfa.zip",
+    "sha256": "ed297fd4bc82e7397bdfc61a7add3a1fabd8b6e4221127f42d3f15c7d65e1a67",
+    "size": 175653977,
+    "notas": "- Nuevo atajo: Ctrl+5 abre Canales favoritos (también con el teclado numérico). Configuración sigue en Ctrl+coma y Ayuda en F1.\n- Incluye lo de 0.2.38: Canales favoritos como lista visible, con los videos del canal en la misma pantalla y Escape para volver."
   }
 }
