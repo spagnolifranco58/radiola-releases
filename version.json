@@ -1,10 +1,10 @@
 {
   "estable": null,
   "alfa": {
-    "version": "0.2.42",
-    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.42/Radiola-0.2.42.zip",
-    "size": 175475444,
-    "sha256": "721b7067b10245c6f71fc55b27aaba4072769a06a7f56efe7847ac826c28f936",
-    "notas": "- Limpieza de cachés más segura: protege las actualizaciones en curso o pendientes de reinicio.\n- Solo borra caché de la ayuda, no sus datos de sesión ni cachés compartidas con otras aplicaciones.\n- Cuenta solo archivos eliminados e informa si quedaron elementos sin limpiar.\n- Incluye la comprobación automática de actualizaciones cada 30 minutos y las mejoras anteriores."
+    "version": "0.2.43",
+    "url": "https://github.com/spagnolifranco58/radiola-releases/releases/download/v0.2.43/Radiola-0.2.43.zip",
+    "size": 175474496,
+    "sha256": "81ca49ab6a99713efae6c0294588b163fa39841e0cb07c789907bc2705e8d6e0",
+    "notas": "- Canales favoritos: Ver en vivo ahora muestra solo lo que el canal está transmitiendo en este momento. Si no está al aire, lo avisa.\n- Radio, fuente YouTube en vivo: nuevo cuadro Filtro con Todo, Videos, En vivo y Canales.\n- Incluye la limpieza de cachés acotada y las mejoras anteriores."
   }
 }
